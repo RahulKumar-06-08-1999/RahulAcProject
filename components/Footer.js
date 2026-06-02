@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { siteConfig, navLinks, phoneLink, whatsappLink } from "@/lib/siteConfig";
 import { Icon } from "./Icons";
+import Logo from "./Logo";
 
 export default function Footer() {
   return (
@@ -9,13 +10,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-primary-600 flex items-center justify-center text-white">
-                <Icon name="snowflake" className="w-6 h-6" strokeWidth={2} />
-              </div>
-              <div>
+            <div className="mb-4">
+              <Logo showText={false} />
+              <div className="mt-2">
                 <div className="font-bold text-white text-base">{siteConfig.shortName}</div>
-                <div className="text-xs text-primary-300 font-semibold">20+ Years Experience</div>
+                <div className="text-xs text-primary-300 font-semibold">Patna's Trusted AC Experts</div>
               </div>
             </div>
             <p className="text-sm leading-relaxed text-gray-400">

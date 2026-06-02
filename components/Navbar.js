@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navLinks, siteConfig, phoneLink, whatsappLink } from "@/lib/siteConfig";
 import { Icon } from "./Icons";
+import Logo from "./Logo";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -37,14 +38,8 @@ export default function Navbar() {
       <div className="container-narrow">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group" aria-label="Patna AC Repair home">
-            <div className="w-10 h-10 rounded-xl bg-blue-gradient flex items-center justify-center text-white shadow-card group-hover:shadow-hover transition">
-              <Icon name="snowflake" className="w-6 h-6" strokeWidth={2} />
-            </div>
-            <div className="leading-tight">
-              <div className="font-bold text-gray-900 text-sm md:text-base">{siteConfig.shortName}</div>
-              <div className="text-[10px] md:text-xs text-primary-600 font-semibold">20+ Years Experience</div>
-            </div>
+          <Link href="/" aria-label="Patna AC Repair home">
+            <Logo />
           </Link>
 
           {/* Desktop nav */}
