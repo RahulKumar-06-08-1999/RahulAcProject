@@ -146,7 +146,7 @@ export default function ContactPage() {
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Rapid Seva Patna - Boring Road Location"
+                title="Rapid Seva - Boring Road Location"
               ></iframe>
             </div>
           </div>
