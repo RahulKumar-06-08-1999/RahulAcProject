@@ -1,4 +1,13 @@
-# Patna AC Repair & Service — Production Website
+# Patna AC Service Frontend
+
+**[Rahul Kumar](https://github.com/RahulKumar-06-08-1999)** · Next.js and Tailwind CSS frontend portfolio project
+
+A local service business needs visitors to find a service, check the areas it covers and get in touch from a phone. This frontend demonstrates that journey with service detail pages, a mobile contact flow and a static export. This repository is a source-code showcase. The separate live frontend for tax and registration services is [Easy Registration](https://easy-registration.com/).
+
+[Explore the service detail template](app/services/%5Bslug%5D/page.js) · [Read the business configuration](lib/siteConfig.js) · [Inspect the static export settings](next.config.mjs)
+
+<details>
+<summary><strong>Original project guide, setup and deployment</strong></summary>
 
 A complete, production-ready static website for an AC Repair & Service business in Patna, Bihar.
 
@@ -222,3 +231,5 @@ The Contact page has a placeholder for a Google Maps embed. To replace it:
 ## 📜 License
 
 Private project. All rights reserved.
+
+</details>
